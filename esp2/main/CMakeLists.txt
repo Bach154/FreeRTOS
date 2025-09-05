@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS 
+        "slave_main.c"
+        "../../common/service/uart_service.c"
+        "../../common/hardware/uart_hw.c"
+    INCLUDE_DIRS 
+        "."
+        "../../common/service"
+        "../../common/hardware"
+)
